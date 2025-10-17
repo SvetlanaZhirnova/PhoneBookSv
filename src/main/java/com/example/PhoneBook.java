@@ -1,7 +1,6 @@
 package com.example;
 
-import java.util.HashMap;
-import java.util.Map;
+import java.util.*;
 
 public class PhoneBook {
     private Map<String, String> nameToNumber = new HashMap<>();
@@ -20,6 +19,9 @@ public class PhoneBook {
 
     public String findByName(String name) {
         return nameToNumber.get(name);
+    }
+    public List<String> printAllNames() {
+        return null;
     }
 }
 
